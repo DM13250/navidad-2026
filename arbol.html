@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071421">
+  <meta name="description" content="Una postal navideña animada para desearte una Feliz Navidad llena de magia.">
+  <title>Feliz Navidad — una noche mágica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" id="scene">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"></div>
+    <svg class="festoon" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <path class="wire" d="M-20 4C200 20 265 63 420 47S650 8 790 35 1030 76 1220 14"/>
+      <g c
+      lass="lamp" style="--delay:-.2s">
+        <path d="M130 18v15" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M124 33h12l-1 9q-5 5-10 0z" style="--lamp-color:#ff8c77"/>
+      </g>
+      <g class="lamp" style="--delay:-1.1s">
+        <path d="M340 48v14" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M334 62h12l-1 9q-5 5-10 0z" style="--lamp-color:#ffe28d"/>
+      </g>
+      <g class="lamp" style="--delay:-.6s">
+        <path d="M555 33v14" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M549 47h12l-1 9q-5 5-10 0z" style="--lamp-color:#a5ecdf"/>
+      </g>
+      <g class="lamp" style="--delay:-1.7s">
+        <path d="M775 30v14" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M769 44h12l-1 9q-5 5-10 0z" style="--lamp-color:#ff8c77"/>
+      </g>
+      <g class="lamp" style="--delay:-.9s">
+        <path d="M990 61v14" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M984 75h12l-1 9q-5 5-10 0z" style="--lamp-color:#ffe28d"/>
+      </g>
+      <g class="lamp" style="--delay:-1.4s">
+        <path d="M1110 41v14" stroke="#8d7957" stroke-width="1.5"/>
+        <path class="lamp-glow" d="M1104 55h12l-1 9q-5 5-10 0z" style="--lamp-color:#a5ecdf"/>
+      </g>
+    </svg>
+    <div class="shooting-star" aria-hidden="true">
+      <svg viewBox="0 0 160 90" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="meteorTrail" x1="0" x2="1" y1="1" y2="0">
+            <stop offset="0" stop-color="#fff0bd" stop-opacity="0"/>
+            <stop offset=".62" stop-color="#fff0bd" stop-opacity=".24"/>
+            <stop offset="1" stop-color="#fff9dc"/>
+          </linearGradient>
+          <linearGradient id="needleLight" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#4b9a6d"/>
+            <stop offset="1" stop-color="#1b684b"/>
+          </linearGradient>
+          <radialGradient id="baubleRed" cx="30%" cy="25%">
+            <stop offset="0" stop-color="#ffb5a0"/>
+            <stop offset=".32" stop-color="#e97567"/>
+            <stop offset="1" stop-color="#a93f45"/>
+          </radialGradient>
+          <radialGradient id="baubleGold" cx="30%" cy="25%">
+            <stop offset="0" stop-color="#fff5c3"/>
+            <stop offset=".34" stop-color="#f2d47f"/>
+            <stop offset="1" stop-color="#bd8745"/>
+          </radialGradient>
+          <radialGradient id="baubleBlue" cx="30%" cy="25%">
+            <stop offset="0" stop-color="#d4fff0"/>
+            <stop offset=".34" stop-color="#8bd3c4"/>
+            <stop offset="1" stop-color="#397a76"/>
+          </radialGradient>
+          <radialGradient id="meteorGold">
+            <stop offset="0" stop-color="#fffef2"/>
+            <stop offset=".5" stop-color="#fff0aa"/>
+            <stop offset="1" stop-color="#ffc75f"/>
+          </radialGradient>
+        </defs>
+        <path d="M12 78Q51 56 105 27" fill="none" stroke="url(#meteorTrail)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M28 75Q62 55 103 31M45 77Q75 57 108 35" fill="none" stroke="#fff4cc" stroke-opacity=".46" stroke-width="1.2" stroke-linecap="round"/>
+        <g class="meteor-core">
+          <path d="m119 7 4.5 12 12.5-4-7 11 11 7-13 1-1 13-7-11-11 7 5-12-11-7 13-1z" fill="url(#meteorGold)" stroke="#fff8d8" stroke-width="1.7" stroke-linejoin="round"/>
+          <circle cx="119" cy="27" r="3" fill="#fff"/>
+          <path d="M151 10v10m-5-5h10M91 11v7m-3.5-3.5h7" stroke="#fff4cc" stroke-width="1.5" stroke-linecap="round" opacity=".9"/>
+        </g>
+      </svg>
+    </div>
+    <div class="moon" aria-hidden="true"></div>
+    <div class="distant-pines" aria-hidden="true"></div>
+    <div class="cabin" aria-hidden="true">
+      <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+        <path class="smoke" d="M179 35q-12-10 0-19t0-17"/>
+        <path d="M160 35h34v37h-34z" fill="#55433c"/>
+        <path d="M18 72 120 12l102 60-10 13-92-51-92 51z" fill="#435052"/>
+        <path d="M22 70 120 15l97 56-8 7-89-49-91 51z" fill="#f3f0e2"/>
+        <path d="m25 79 95-51 94 51v65H25z" fill="#57433d"/>
+        <path d="M25 79h190v13H25z" fill="#74554a"/>
+        <path d="M36 89h168v53H36z" fill="#493a38"/>
+        <path class="window" d="M50 101h31v28H50zM158 101h31v28h-31z"/>
+        <path d="M54 105h23v20H54zM162 105h23v20h-23z" fill="#ffe5aa"/>
+        <path d="M104 108q16-10 32 0v34h-32z" fill="#352f32"/>
+        <circle cx="128" cy="125" r="1.7" fill="#f3d996"/>
+        <path d="M19 143h202" stroke="#e8eee1" stroke-width="5" stroke-linecap="round"/>
+        <path d="M13 146q55-7 107-1 59 7 110-1" fill="none" stroke="#fffdf3" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+      </svg>
+    </div>
+    <div class="horizon" aria-hidden="true"></div>
+
+    <header class="greeting">
+      <p class="eyebrow">Una noche para compartir</p>
+      <h1>Feliz Navidad</h1>
+      <p class="subtitle">Que nunca falten abrazos, risas y un hogar al que volver</p>
+    </header>
+
+    <button class="magic-button" id="magicButton" type="button" aria-label="Encender la magia del árbol" aria-pressed="false" title="Encender la magia">✧</button>
+    <button class="music-button" id="musicButton" type="button" aria-label="Reproducir música navideña original" aria-pressed="false" title="Música navideña original">♫</button>
+    <span class="sr-only" id="musicStatus" aria-live="polite"></span>
+
+    <div class="tree-wrap" aria-hidden="true">
+      <div class="tree-glow"></div>
+      <svg class="tree-svg" viewBox="0 0 400 530" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="needles" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#26745a"/>
+            <stop offset=".48" stop-color="#155641"/>
+            <stop offset="1" stop-color="#0b382f"/>
+          </linearGradient>
+          <linearGradient id="snowTip" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#f8fff8"/>
+            <stop offset="1" stop-color="#c5ded9"/>
+          </linearGradient>
+          <radialGradient id="starGold">
+            <stop offset="0" stop-color="#fff5c7"/>
+            <stop offset=".62" stop-color="#ffdc7f"/>
+            <stop offset="1" stop-color="#eaa947"/>
+          </radialGradient>
+          <radialGradient id="starHalo">
+            <stop offset="0" stop-color="#fff4c4" stop-opacity=".85"/>
+            <stop offset=".35" stop-color="#ffd975" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#ffd975" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <path class="trunk" d="M177 426h46l11 79h-68z"/>
+        <path class="branch" fill="url(#needles)" d="M200 45 172 114 185 106 133 181 153 173 94 253 121 244 55 331 91 319 34 396 138 386 119 430h162l-19-44 104 10-56-77 36 12-66-87 28 9-60-80 20 9-49-75 18 10-37-64z"/>
+        <g class="bough-detail">
+          <path d="M192 139q-18 7-36 25 19-8 37-6M208 139q18 7 36 25-19-8-37-6"/>
+          <path d="M170 195q-23 9-47 34 26-11 48-9M230 195q23 9 47 34-26-11-48-9"/>
+          <path d="M143 260q-27 12-58 39 31-13 62-12M257 260q27 12 58 39-31-13-62-12"/>
+          <path d="M112 327q-26 13-53 39 33-14 65-10M288 327q26 13 53 39-33-14-65-10"/>
+        </g>
+        <path class="branch" fill="none" stroke="url(#snowTip)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".82" d="M190 74q7 1 13-2M132 183q8-4 16-3M94 254q9-4 18-3M57 331q12-5 23-5M333 317q10 3 18 7"/>
+        <path class="garland" d="M178 135c42 20 39 30 1 43-42 14-42 29 0 41 45 13 44 29 1 42-49 14-48 31 1 44 52 14 49 32 0 45-54 15-54 32 2 47"/>
+        <path class="garland" d="M221 135c-42 20-39 30-1 43 42 14 42 29 0 41-45 13-44 29-1 42 49 14 48 31-1 44-52 14-49 32 0 45 54 15 54 32-2 47" opacity=".72"/>
+        <path class="garland-thread" d="M178 135c42 20 39 30 1 43-42 14-42 29 0 41 45 13 44 29 1 42-49 14-48 31 1 44 52 14 49 32 0 45-54 15-54 32 2 47"/>
+        <g>
+          <circle class="ornament" cx="184" cy="169" r="8" fill="url(#baubleRed)" style="--twinkle:2.4s;--wait:-.8s;color:#ff8176"/>
+          <circle class="ornament" cx="226" cy="201" r="7" fill="url(#baubleGold)" style="--twinkle:1.9s;--wait:-1.1s;color:#ffe08b"/>
+          <circle class="ornament" cx="161" cy="221" r="8" fill="url(#baubleBlue)" style="--twinkle:2.7s;--wait:-.4s;color:#bcf5f4"/>
+          <circle class="ornament" cx="239" cy="250" r="9" fill="url(#baubleRed)" style="--twinkle:2.1s;--wait:-1.5s;color:#ff8176"/>
+          <circle class="ornament" cx="179" cy="266" r="7" fill="url(#baubleGold)" style="--twinkle:1.8s;--wait:-.6s;color:#ffe08b"/>
+          <circle class="ornament" cx="139" cy="291" r="9" fill="url(#baubleBlue)" style="--twinkle:2.5s;--wait:-1.8s;color:#bcf5f4"/>
+          <circle class="ornament" cx="214" cy="306" r="9" fill="url(#baubleRed)" style="--twinkle:2.2s;--wait:-.9s;color:#ff8176"/>
+          <circle class="ornament" cx="268" cy="326" r="8" fill="url(#baubleGold)" style="--twinkle:1.7s;--wait:-.2s;color:#ffe08b"/>
+          <circle class="ornament" cx="176" cy="345" r="10" fill="url(#baubleBlue)" style="--twinkle:2.3s;--wait:-1.3s;color:#bcf5f4"/>
+          <circle class="ornament" cx="119" cy="365" r="8" fill="url(#baubleRed)" style="--twinkle:2s;--wait:-.5s;color:#ff8176"/>
+          <circle class="ornament" cx="238" cy="378" r="9" fill="url(#baubleGold)" style="--twinkle:2.6s;--wait:-1.7s;color:#ffe08b"/>
+          <circle class="ornament" cx="297" cy="373" r="8" fill="url(#baubleBlue)" style="--twinkle:1.9s;--wait:-.7s;color:#bcf5f4"/>
+        </g>
+        <g>
+          <circle class="bulb" cx="202" cy="145" r="3.1" style="--bulb-color:#ffe28d;--twinkle:1.7s;--wait:-.5s"/>
+          <circle class="bulb" cx="158" cy="193" r="3" style="--bulb-color:#ff8c77;--twinkle:2s;--wait:-1.2s"/>
+          <circle class="bulb" cx="219" cy="225" r="3.2" style="--bulb-color:#a5ecdf;--twinkle:1.5s;--wait:-.7s"/>
+          <circle class="bulb" cx="190" cy="244" r="2.8" style="--bulb-color:#ffe28d;--twinkle:2.1s;--wait:-.2s"/>
+          <circle class="bulb" cx="263" cy="279" r="3.2" style="--bulb-color:#ff8c77;--twinkle:1.6s;--wait:-1s"/>
+          <circle class="bulb" cx="155" cy="317" r="3" style="--bulb-color:#ffe28d;--twinkle:1.8s;--wait:-1.4s"/>
+          <circle class="bulb" cx="231" cy="341" r="3.3" style="--bulb-color:#a5ecdf;--twinkle:1.6s;--wait:-.4s"/>
+          <circle class="bulb" cx="199" cy="395" r="3.2" style="--bulb-color:#ff8c77;--twinkle:2.1s;--wait:-1.1s"/>
+          <circle class="bulb" cx="286" cy="393" r="2.8" style="--bulb-color:#ffe28d;--twinkle:1.5s;--wait:-.8s"/>
+        </g>
+        <g class="star-top">
+          <circle class="star-halo" cx="200" cy="47" r="36"/>
+          <path class="star-ray" d="M200 1v9m0 74v9m-45-46h9m72 0h9"/>
+          <path d="m200 20 8 18 20 2-15 13 5 20-18-11-18 11 5-20-15-13 20-2z" fill="url(#starGold)" stroke="#fff1bc" stroke-width="2"/>
+          <circle cx="200" cy="47" r="3" fill="#fff9df"/>
+        </g>
+      </svg>
+    </div>
+    <div class="presents" aria-hidden="true">
+      <svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="giftRed" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#e77769"/>
+            <stop offset="1" stop-color="#ad3948"/>
+          </linearGradient>
+          <linearGradient id="giftBlue" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#79bfc0"/>
+            <stop offset="1" stop-color="#397a83"/>
+          </linearGradient>
+          <linearGradient id="giftGold" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#f8d987"/>
+            <stop offset="1" stop-color="#c88c42"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="110" cy="103" rx="104" ry="8" fill="#f3f6e8" opacity=".52"/>
+        <g class="present-back">
+          <path d="M17 53h65v45H17z" fill="url(#giftBlue)"/>
+          <path d="M12 46h75v13H12z" rx="3" fill="#a8d7ce"/>
+          <path d="M42 47h14v51H42z" fill="#f2d48f"/>
+          <path d="M49 46c-22-2-22-19-11-19 8 0 11 9 11 19 0-17 18-21 19-12 1 7-9 12-19 12z" fill="#f2d48f"/>
+          <path d="M20 70h58" stroke="#bce2da" stroke-opacity=".5" stroke-width="2"/>
+        </g>
+        <g class="present-back">
+          <path d="M151 63h54v35h-54z" fill="url(#giftGold)"/>
+          <path d="M147 56h62v12h-62z" fill="#f4dda2"/>
+          <path d="M171 57h13v41h-13z" fill="#bb5360"/>
+          <path d="M177 56c-17-2-17-15-8-15 6 0 8 7 8 15 0-13 14-16 15-9 1 5-7 9-15 9z" fill="#bb5360"/>
+        </g>
+        <g class="present-front">
+          <path d="M69 45h83v53H69z" fill="url(#giftRed)"/>
+          <path d="M64 37h93v15H64z" fill="#f1c878"/>
+          <path d="M103 38h16v60h-16z" fill="#f7e4ae"/>
+          <path d="M111 37c-26-2-26-22-13-22 9 0 13 10 13 22 0-18 20-23 21-13 1 8-10 13-21 13z" fill="#f7e4ae"/>
+          <path d="m86 70 7 7 13-14" fill="none" stroke="#f8e9be" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+          <circle cx="137" cy="77" r="2" fill="#ffd993"/>
+        </g>
+        <path class="gift-sparkle" d="m18 28 3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff0bd"/>
+        <path class="gift-sparkle" d="m195 29 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fff0bd" style="animation-delay:.7s"/>
+      </svg>
+    </div>
+    <div class="burro" aria-hidden="true">
+      <svg class="donkey-old" viewBox="0 0 220 190" role="img" aria-label="Burrito sabanero bebé navideño, de ojos grandes y tiernos" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="donkeyCoat" cx="34%" cy="24%">
+            <stop offset="0" stop-color="#d5a176"/>
+            <stop offset=".62" stop-color="#b77e55"/>
+            <stop offset="1" stop-color="#885939"/>
+          </linearGradient>
+          <radialGradient id="donkeyMuzzle" cx="38%" cy="25%">
+            <stop offset="0" stop-color="#fff0d9"/>
+            <stop offset="1" stop-color="#dec09d"/>
+          </linearGradient>
+          <linearGradient id="donkeyBlanket" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#ce6260"/>
+            <stop offset=".55" stop-color="#a9424b"/>
+            <stop offset="1" stop-color="#773747"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="119" cy="163" rx="95" ry="10" fill="#8fa59d" opacity=".36"/>
+        <path class="donkey-tail" d="M43 83Q24 78 22 58" fill="none" stroke="#885939" stroke-width="5" stroke-linecap="round"/>
+        <path d="M22 62q-10-10-4-17 10 5 9 16z" fill="#6d4933"/>
+        <g class="donkey-leg">
+          <path d="m65 118-4 32q0 6 8 6l8-2 2-37z" fill="#9c6946"/>
+          <path d="m62 149 16-1 5 8q-8 5-23 0z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="m91 119 2 32q1 6 8 5l7-2-2-39z" fill="#aa744d"/>
+          <path d="m93 149 15-1 5 8q-8 5-22 0z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="m143 116 4 35q1 6 8 5l7-3-5-40z" fill="#9c6946"/>
+          <path d="m147 148 15-2 5 8q-8 5-22 1z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="m169 108 9 43q2 6 10 3l6-4-10-44z" fill="#aa744d"/>
+          <path d="m178 149 15-4 6 7q-8 7-23 4z" fill="#554139"/>
+        </g>
+        <g class="donkey-body">
+          <path d="M43 77Q52 59 82 58l61 5q24 2 31 25l-8 31q-9 17-35 15l-60-4Q42 124 37 104q-2-15 6-27z" fill="url(#donkeyCoat)" stroke="#81583d" stroke-width="2"/>
+          <path d="M55 75q17-12 38-5l20 12-8 45-36-2q-21-8-22-27z" fill="url(#donkeyBlanket)" stroke="#f0d18a" stroke-width="2.5"/>
+          <path d="M59 79q15-9 29-5l17 10-6 38q-17 5-31-3z" fill="none" stroke="#f2d794" stroke-width="1.5"/>
+          <path d="M66 86h34m-39 9h43m-40 9h39m-34 9h32" stroke="#f2d794" stroke-opacity=".68" stroke-width="1.5"/>
+          <path d="m81 88 3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 7-1z" fill="#ffe5a0"/>
+          <circle cx="94" cy="103" r="2" fill="#f5d992"/>
+          <path d="M56 116q16 9 49 7" fill="none" stroke="#f3d98f" stroke-width="4" stroke-linecap="round"/>
+          <path d="M143 70q11-10 15-30l18-7q13 8 7 29l-9 28-5 20q-15 11-29-1l-4-19z" fill="url(#donkeyCoat)" stroke="#81583d" stroke-width="2"/>
+          <path d="M163 82q16-10 31 0l11 12q2 14-15 18l-23-4q-12-8-4-22z" fill="url(#donkeyMuzzle)" stroke="#b48b68" stroke-width="1.5"/>
+          <path class="donkey-ear" d="M151 45q-12-31-3-37 12-2 19 32z" fill="#a96f49" stroke="#81583d" stroke-width="2"/>
+          <path d="M151 40q-7-21-4-25 5 4 10 23z" fill="#e1a596"/>
+          <path class="donkey-ear" d="M169 41q0-34 11-38 11 3 9 37z" fill="#bd835a" stroke="#81583d" stroke-width="2"/>
+          <path d="M175 34q2-19 6-22 5 3 5 21z" fill="#e9b5a2"/>
+          <path d="M145 50q11-15 24-11l-2 9q-11 0-17 10z" fill="#76503a"/>
+          <ellipse cx="172" cy="58" rx="5.2" ry="6.2" fill="#342b27"/>
+          <ellipse cx="173.5" cy="56.2" rx="1.7" ry="2.1" fill="#fff8e9"/>
+          <path d="M172 70q8 8 16 1" fill="none" stroke="#704a3b" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M175 73q5 3 9 0" fill="none" stroke="#fff1df" stroke-width="1.4" stroke-linecap="round"/>
+          <ellipse cx="161" cy="78" rx="5" ry="3" fill="#e58f7f" opacity=".6"/>
+          <ellipse cx="199" cy="96" rx="2.7" ry="2" fill="#765548"/>
+          <ellipse cx="193" cy="99" rx="2.5" ry="1.8" fill="#765548"/>
+          <path d="M137 69q13 7 25 4" fill="none" stroke="#e5c77e" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M140 71v14" stroke="#e5c77e" stroke-width="2"/>
+          <g class="donkey-bell">
+            <path d="m136 82 7-3 6 8-7 5z" fill="#f1ca68" stroke="#fff0b0" stroke-width="1"/>
+            <circle cx="142" cy="91" r="1.5" fill="#59452c"/>
+          </g>
+          <path d="M109 69q12-8 24 0" fill="none" stroke="#e2bb8a" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <svg viewBox="0 0 220 190" role="img" aria-label="Burrito sabanero bebé con grandes ojos tiernos, manta roja y cascabel" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="babyDonkeyCoat" cx="32%" cy="24%">
+            <stop offset="0" stop-color="#e4bd91"/>
+            <stop offset=".68" stop-color="#bf8e65"/>
+            <stop offset="1" stop-color="#946849"/>
+          </radialGradient>
+          <radialGradient id="babyDonkeyMuzzle" cx="35%" cy="25%">
+            <stop offset="0" stop-color="#fff9ed"/>
+            <stop offset="1" stop-color="#e6cda9"/>
+          </radialGradient>
+          <linearGradient id="babyDonkeyBlanket" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#d87569"/>
+            <stop offset="1" stop-color="#a5414c"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="108" cy="170" rx="72" ry="8" fill="#728c82" opacity=".3"/>
+        <path class="donkey-tail" d="M56 126q-23-4-26-23" fill="none" stroke="#946849" stroke-width="5" stroke-linecap="round"/>
+        <path d="M31 105q-8-7-4-13 9 3 10 13z" fill="#735139"/>
+        <g class="donkey-leg">
+          <path d="M64 132q-3 15-1 26 1 7 11 6l7-3-2-29z" fill="#ac7c55"/>
+          <path d="M62 155q9 3 19 0l5 8q-2 5-24 2-5-3 0-10z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="M94 136q-1 14 2 22 2 7 11 5l6-4-5-27z" fill="#c09269"/>
+          <path d="M96 156q9 3 18-1l6 8q-2 5-24 4-5-3 0-11z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="M131 134q-2 14 0 24 2 7 11 5l7-4-4-28z" fill="#ac7c55"/>
+          <path d="M131 155q9 3 19-1l6 8q-2 5-24 5-5-3-1-12z" fill="#554139"/>
+        </g>
+        <g class="donkey-leg">
+          <path d="M157 129q1 14 6 24 3 6 12 2l5-5-10-26z" fill="#c09269"/>
+          <path d="M164 153q9 1 17-5l7 7q-1 6-22 9-6-2-2-11z" fill="#554139"/>
+        </g>
+        <g class="donkey-body">
+          <ellipse cx="106" cy="120" rx="64" ry="34" fill="url(#babyDonkeyCoat)" stroke="#916848" stroke-width="2"/>
+          <path d="M59 104q19-15 46-5l25 16-8 31q-34 13-61-4z" fill="url(#babyDonkeyBlanket)" stroke="#f4dda3" stroke-width="2.5"/>
+          <path d="M66 106q16-10 35-4l19 14-7 25q-23 9-42-3z" fill="none" stroke="#f4dda3" stroke-width="1.5"/>
+          <path d="M72 113h38m-41 8h41m-34 8h31" stroke="#f4dda3" stroke-opacity=".68" stroke-width="1.4"/>
+          <path d="m91 109 3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 7-1z" fill="#fff0bd"/>
+          <path d="M128 105q-3-16 5-31 10-17 31-14 21 3 27 23l-2 28q-10 22-34 22-20-2-27-18z" fill="url(#babyDonkeyCoat)" stroke="#916848" stroke-width="2"/>
+          <g class="donkey-ears">
+            <path d="M139 70q-18-27-12-48 3-8 10-1l19 34z" fill="#aa7952" stroke="#895f42" stroke-width="2"/>
+            <path d="M136 61q-12-23-9-35 2-5 5 0l14 31z" fill="#e7aaa1"/>
+            <path d="M165 56q1-31 15-41 7-5 9 4l-3 38z" fill="#c09168" stroke="#895f42" stroke-width="2"/>
+            <path d="M171 52q3-24 11-30 4-2 3 5l-3 24z" fill="#edb8a7"/>
+          </g>
+          <path d="M132 78q10-8 20-7" fill="none" stroke="#80583f" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="145" cy="80" rx="6.5" ry="8.5" fill="#302925"/>
+          <ellipse cx="147" cy="76.5" rx="2.4" ry="3" fill="#fffaf0"/>
+          <ellipse cx="172" cy="78" rx="6.5" ry="8.5" fill="#302925"/>
+          <ellipse cx="174" cy="74.5" rx="2.4" ry="3" fill="#fffaf0"/>
+          <ellipse cx="131" cy="96" rx="7" ry="4" fill="#e58f7f" opacity=".5"/>
+          <ellipse cx="164" cy="103" rx="25" ry="18" fill="url(#babyDonkeyMuzzle)" stroke="#c09a75" stroke-width="1.5"/>
+          <path d="M146 99q17-10 34 0" fill="none" stroke="#fff9ed" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+          <ellipse cx="157" cy="102" rx="2.8" ry="2" fill="#75584b"/>
+          <ellipse cx="170" cy="102" rx="2.8" ry="2" fill="#75584b"/>
+          <path d="M159 111q6 7 13 0" fill="none" stroke="#765244" stroke-width="2" stroke-linecap="round"/>
+          <path d="M127 113q16 8 30 2l7 12q-19 10-38-2z" fill="#b94d53"/>
+          <path d="M130 114q13 6 25 2" fill="none" stroke="#f4dda3" stroke-width="2"/>
+          <path d="M150 125v8" stroke="#e8c46e" stroke-width="2"/>
+          <g class="donkey-bell">
+            <path d="m146 132 8-2 5 8-8 5z" fill="#efc663" stroke="#fff0b0" stroke-width="1"/>
+            <circle cx="152" cy="141" r="1.5" fill="#59452c"/>
+          </g>
+          <path d="M128 56q5-22 25-27 21-4 34 11l-4 8q-25-9-52 15z" fill="#c84f53"/>
+          <path d="M128 55q25-13 55-7l-4 10q-26-5-51 9z" fill="#fff5e5"/>
+          <path d="M134 55q3-5 6-4m6-4q3-4 6-4m7-2q3-4 6-3" fill="none" stroke="#e2d4c4" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="183" cy="38" r="7" fill="#fff7e9" stroke="#e9ded0" stroke-width="1.5"/>
+        </g>
+      </svg>
+    </div>
+    <button class="snow-pal" id="snowPal" type="button" aria-label="Haz que el muñeco de nieve salude" title="¡Saluda al muñeco de nieve!">
+      <svg viewBox="0 0 180 230" role="img" aria-label="Un muñeco de nieve sonriente, sin gorro, con bufanda roja">
+        <defs>
+          <radialGradient id="snowBody" cx="35%" cy="28%">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="1" stop-color="#d8e9e9"/>
+          </radialGradient>
+          <linearGradient id="scarf" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#f07868"/>
+            <stop offset="1" stop-color="#b83d4b"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="92" cy="215" rx="58" ry="9" fill="#c4d9d4" opacity=".55"/>
+        <g class="pal-body">
+          <circle cx="92" cy="165" r="48" fill="url(#snowBody)" stroke="#c8dddc" stroke-width="2"/>
+          <circle cx="92" cy="104" r="37" fill="url(#snowBody)" stroke="#c8dddc" stroke-width="2"/>
+          <circle cx="92" cy="54" r="29" fill="url(#snowBody)" stroke="#c8dddc" stroke-width="2"/>
+          <path d="M66 74q26 12 52 0l-4 15q-23 10-45 0z" fill="url(#scarf)"/>
+          <path class="scarf-tail" d="m108 84 19 8-7 32-16-5z" fill="#d85358"/>
+          <path d="M82 28 75 17m7 11 4-15m-4 15 11-11" fill="none" stroke="#79543d" stroke-width="3" stroke-linecap="round"/>
+          <path d="m90 55 31 7-29 8z" fill="#e98549"/>
+          <ellipse class="pal-eye" cx="82" cy="49" rx="4" ry="4.6" fill="#263e45"/>
+          <ellipse class="pal-eye" cx="101" cy="49" rx="4" ry="4.6" fill="#263e45" style="animation-delay:.15s"/>
+          <circle cx="83" cy="47.7" r="1.25" fill="#fff"/>
+          <circle cx="102" cy="47.7" r="1.25" fill="#fff"/>
+          <circle cx="72" cy="61" r="5" fill="#ef9b91" opacity=".55"/>
+          <circle cx="108" cy="61" r="5" fill="#ef9b91" opacity=".55"/>
+          <path d="M82 68q10 12 21 0" fill="#7a5145" stroke="#596c69" stroke-width="2" stroke-linecap="round"/>
+          <path d="M88 72q4 2 8 0" fill="none" stroke="#fffaf0" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="92" cy="143" r="3.3" fill="#607b79"/>
+          <circle cx="92" cy="163" r="3.3" fill="#607b79"/>
+          <circle cx="92" cy="183" r="3.3" fill="#607b79"/>
+          <g class="twig-arm" fill="none" stroke="#79543d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+            <path d="M50 128 25 112 13 96M26 112l2-16"/>
+          </g>
+          <path d="m132 127 23-14 8-17m-8 17 10 2" fill="none" stroke="#79543d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+          <path d="m67 207-10 8m51-8 10 8" stroke="#75685c" stroke-linecap="round" stroke-width="4"/>
+        </g>
+      </svg>
+    </button>
+    <div class="snow-drift" aria-hidden="true"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <p class="wish">Paz, esperanza y abrazos para <span>compartir</span> ✨</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
